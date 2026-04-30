@@ -1,0 +1,13 @@
+{
+  "name": "4kelly",
+  "owner": {
+    "name": "Ryan Kelly"
+  },
+  "plugins": [
+    {
+      "name": "specs-driven",
+      "source": "./plugins/specs-driven",
+      "description": "Spec-driven development with gherkin features and an index.md catalog. Hooks keep code and specs in sync without per-turn prompting."
+    }
+  ]
+}

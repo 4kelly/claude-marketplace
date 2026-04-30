@@ -1,0 +1,8 @@
+{
+  "name": "specs-driven",
+  "version": "0.1.0",
+  "description": "Spec-driven development with gherkin features, an index.md catalog, and hook-enforced reminders to keep code and specs in sync.",
+  "author": {
+    "name": "Ryan Kelly"
+  }
+}
